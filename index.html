@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Футбол</title>
+  <style>
+    :root { --bg: #f6f8f6; --text: #18231b; --title: #1f7a3a; --line: #c9d8cc; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #111813; --text: #e6eee7; --title: #74d690; --line: #35483a; color-scheme: dark; }
+    }
+    body { margin: 0; font-family: Arial, sans-serif; line-height: 1.6; background: var(--bg); color: var(--text); }
+    header { padding: 36px 16px; text-align: center; color: white;
+             background: repeating-linear-gradient(90deg, #1f7a3a 0 60px, #238643 60px 120px);
+             border-bottom: 6px solid white; }
+    header h1 { margin: 0; font-size: 2.4em; }
+    main { max-width: 700px; margin: 0 auto; padding: 16px; }
+    h2 { color: var(--title); border-bottom: 2px solid var(--line); }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { border: 1px solid var(--line); padding: 6px; text-align: left; }
+    th { background: #1f7a3a; color: white; }
+    a { color: var(--title); }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>⚽ Футбол</h1>
+    <div>Найпопулярніша спортивна гра у світі</div>
+  </header>
+
+  <main>
+
+    <!-- Історія -->
+    <h2>Коротка історія</h2>
+    <p>Сучасний футбол зародився в <b>Англії</b>. У <b>1863 році</b> в Лондоні створили Футбольну асоціацію та записали єдині правила гри.</p>
+    <p>У 1904 році в Парижі заснували <i>ФІФА</i> — міжнародну федерацію футболу. Перший чемпіонат світу відбувся у <u>1930 році в Уругваї</u>, і перемогли господарі.</p>
+
+    <!-- Маркований список -->
+    <h2>Основні правила</h2>
+    <ul>
+      <li>У кожній команді на полі <b>11 гравців</b>, один із них — воротар.</li>
+      <li>Матч триває два тайми по 45 хвилин.</li>
+      <li>Грати руками може лише воротар у своєму штрафному майданчику.</li>
+      <li>Жовта картка — попередження, червона — вилучення з поля.</li>
+      <li>Пенальті пробивають з відстані 11 метрів.</li>
+    </ul>
+
+    <!-- Нумерований список -->
+    <h2>Позиції гравців</h2>
+    <ol>
+      <li><b>Воротар</b> — захищає ворота.</li>
+      <li><b>Захисники</b> — не дають супернику забити.</li>
+      <li><b>Півзахисники</b> — пов’язують захист і атаку.</li>
+      <li><b>Нападники</b> — забивають голи.</li>
+    </ol>
+
+    <!-- Таблиця -->
+    <h2>Чемпіони світу 2010–2026</h2>
+    <table>
+      <tr><th>Рік</th><th>Чемпіон</th><th>Суперник у фіналі</th><th>Рахунок</th></tr>
+      <tr><td>2010</td><td>Іспанія</td><td>Нідерланди</td><td>1:0</td></tr>
+      <tr><td>2014</td><td>Німеччина</td><td>Аргентина</td><td>1:0</td></tr>
+      <tr><td>2018</td><td>Франція</td><td>Хорватія</td><td>4:2</td></tr>
+      <tr><td>2022</td><td>Аргентина</td><td>Франція</td><td>3:3 (пен. 4:2)</td></tr>
+      <tr><td>2026</td><td>Іспанія</td><td>Аргентина</td><td>1:0</td></tr>
+    </table>
+
+    <!-- Український футбол -->
+    <h2>Українські володарі «Золотого м’яча»</h2>
+    <ul>
+      <li>Олег Блохін — 1975 рік</li>
+      <li>Ігор Бєланов — 1986 рік</li>
+      <li>Андрій Шевченко — 2004 рік</li>
+    </ul>
+    <p>У 2006 році збірна України дійшла до чвертьфіналу чемпіонату світу.</p>
+
+    <hr>
+    <p>Дізнатися більше:<br>
+      <a href="https://uaf.ua">Українська асоціація футболу</a><br>
+      <a href="https://www.fifa.com">Офіційний сайт ФІФА</a>
+    </p>
+
+  </main>
+</body>
+</html>
